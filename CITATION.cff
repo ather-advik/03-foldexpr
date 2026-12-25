@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "03-foldexpr"
+type: software
+version: 0.1.0
+date-released: 2026-12-25
+license: MIT
+message: "Experimental software; review authorship before citation."
+abstract: "A constant-folder for a deliberately restricted Python-expression subset: numeric literals, unary signs and `+ - * / **`. It uses Python's AST, rejects calls and unknown node types, and leaves division-by-zero expressions unfurled."
